@@ -1,6 +1,6 @@
-# Numbat Njord — Pomodoro Flow
+# numbat njord — pomodoro flow
 
-A React pomodoro focus timer: animated SVG progress ring, focus/short/long modes, automatic cycle rotation and session statistics.
+a react pomodoro focus timer: animated svg progress ring, focus/short/long modes, automatic cycle rotation and session statistics.
 
 <div align="center">
 
@@ -8,13 +8,13 @@ A React pomodoro focus timer: animated SVG progress ring, focus/short/long modes
 ![stack](https://img.shields.io/badge/stack-html%2Fcss%2Fjs%20%2B%20react-orange)
 ![pages](https://img.shields.io/badge/github%20pages-live-brightgreen)
 
-**[Live Demo](https://ruslanfridenli.github.io/numbat-njord/)** · **[Deutsch ↓](#-deutsch)**
+**[live demo](https://ruslanfridenli.github.io/numbat-njord/)** · **[deutsch ↓](#-deutsch)**
 
 </div>
 
 ---
 
-## Screenshots
+## screenshots
 
 ![desktop-main.png](docs/screenshots/desktop-main.png)
 
@@ -22,16 +22,16 @@ A React pomodoro focus timer: animated SVG progress ring, focus/short/long modes
 
 ![mobile-main.png](docs/screenshots/mobile-main.png)
 
-## Features
+## features
 
-- Animated SVG progress ring
-- Focus / short break / long break modes
-- Automatic pomodoro cycle rotation
-- Session and cycle counters
-- Keyboard-friendly controls
-- English/German interface
+- animated svg progress ring
+- focus / short break / long break modes
+- automatic pomodoro cycle rotation
+- session and cycle counters
+- keyboard-friendly controls
+- english/german interface
 
-## Local development
+## local development
 
 ```bash
 git clone https://github.com/ruslanfridenli/numbat-njord.git
@@ -40,26 +40,26 @@ cd numbat-njord
 npx serve .
 ```
 
-No build step, no dependencies — pure static site.
+no build step, no dependencies — pure static site.
 
 ---
 
-## 🇩🇪 Deutsch
+## 🇩🇪 deutsch
 
-### Numbat Njord — Pomodoro Flow
+### numbat njord — pomodoro flow
 
-Ein React-Pomodoro-Timer: animierter SVG-Fortschrittsring, Fokus-/Kurz-/Langpausen-Modi, automatischer Zykluswechsel und Sitzungsstatistik.
+ein react-pomodoro-timer: animierter svg-fortschrittsring, fokus-/kurz-/langpausen-modi, automatischer zykluswechsel und sitzungsstatistik.
 
-### Funktionen
+### funktionen
 
-- Animierter SVG-Fortschrittsring
-- Fokus-/Kurz-/Langpausen-Modi
-- Automatische Pomodoro-Zyklen
-- Sitzungs- und Zykluszähler
-- Tastaturfreundliche Steuerung
-- Englische/deutsche Oberfläche
+- animierter svg-fortschrittsring
+- fokus-/kurz-/langpausen-modi
+- automatische pomodoro-zyklen
+- sitzungs- und zykluszähler
+- tastaturfreundliche steuerung
+- englische/deutsche oberfläche
 
-### Lokale Entwicklung
+### lokale entwicklung
 
 ```bash
 git clone https://github.com/ruslanfridenli/numbat-njord.git
@@ -67,18 +67,14 @@ cd numbat-njord
 npx serve .
 ```
 
-Reine statische Seite — kein Build-Schritt, keine Abhängigkeiten.
+reine statische seite — kein build-schritt, keine abhängigkeiten.
 
 ---
 
-## ☕ Support / Unterstützen
+## ☕ support / unterstützen
 
-Wenn dir diese Website beim Lernen hilft, würde mir eine Spende sehr viel bedeuten und dabei helfen, sie weiterzuentwickeln. Alternativ kannst du das Projekt mit einem Stern im github repo unterstützen. Vielen Dank!
-
-- Solana: `zQpgZ6nGigww7vYpz3Qqxb1BT44kqS567vFaLTeHagS`
-- Ethereum: `0x9c4fE1B2e9a1A9c22312c8296BB088Ca0e8F1B4e`
-- Bitcoin: `bc1p2jltk9ya9kyzv35d8kxn7mmg9jqkx66cqtgzqwe75zlr4v9jk4hsv468q7`
+- solana: `zQpgZ6nGigww7vYpz3Qqxb1BT44kqS567vFaLTeHagS`
 
 ---
 
-Made with care. Feedback welcome via issues.
+made with care. feedback welcome via issues.
